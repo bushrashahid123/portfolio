@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bushra Shahid - Software Engineering Student & Aspiring Software Developer Portfolio. Explore skills, projects, certifications, and experience.">
+    <meta name="keywords" content="Bushra Shahid, Software Engineer, Web Developer, Portfolio, Karachi Pakistan, Computer Science">
+    <meta name="author" content="Bushra Shahid">
+    <title>Bushra Shahid | Software Engineering Student & Aspiring Developer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2332152F'/><text x='50%' y='62%' font-size='50' font-weight='bold' fill='%23E5A52B' text-anchor='middle' font-family='sans-serif'>BS</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Custom Stylesheets -->
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Ambient Background Glows -->
+    <div class="ambient-glow glow-1" aria-hidden="true"></div>
+    <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#hero">
+                <span class="brand-monogram">BS</span>
+                <span class="brand-name ms-2">Bushra Shahid</span>
+                <span class="brand-dot"></span>
+            </a>
+
+            <!-- Mobile Controls Wrapper -->
+            <div class="d-flex align-items-center d-lg-none gap-2">
+                <!-- Theme Toggle Button (Mobile) -->
+                <button class="theme-toggle-btn mobile-theme-btn" id="mobileThemeToggle" aria-label="Toggle Dark and Light Mode" title="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                
+                <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#hero">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#education">Education</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">Experience</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#certifications">Certifications</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Desktop Action Items -->
+                <div class="d-none d-lg-flex align-items-center ms-lg-3 gap-3">
+                    <!-- Theme Toggle Button -->
+                    <button class="theme-toggle-btn" id="desktopThemeToggle" aria-label="Toggle Dark and Light Mode" title="Toggle Theme">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <!-- Resume Download Link -->
+                    <a href="assets/Bushra_Shahid_Resume.pdf" download="Bushra_Shahid_Resume.pdf" class="btn btn-nav-resume">
+                        <i class="fa-solid fa-download me-1"></i> Resume
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section d-flex align-items-center" id="hero">
+        <div class="container">
+            <div class="row align-items-center min-vh-100 py-5">
+                
+                <!-- Left Column: Introduction & CTAs -->
+                <div class="col-lg-6 hero-content-col order-2 order-lg-1">
+                    <div class="hero-badge-wrapper fade-in-up">
+                        <span class="hero-badge">
+                            <i class="fa-solid fa-sparkles text-marigold me-2"></i>Hello, I'm
+                        </span>
+                        <div class="status-pill ms-2">
+                            <span class="pulse-dot"></span> Open to Internships
+                        </div>
+                    </div>
+
+                    <h1 class="hero-name fade-in-up delay-1">
+                        BUSHRA SHAHID
+                    </h1>
+
+                    <div class="hero-title-box fade-in-up delay-2">
+                        <span class="terminal-prefix">&gt; </span>
+                        <span class="typing-text" id="typingText"></span>
+                        <span class="cursor-blink">|</span>
+                    </div>
+
+                    <p class="hero-bio fade-in-up delay-3">
+                        I'm passionate about technology, problem-solving and creating meaningful digital experiences. I'm continuously learning and developing my skills to become a professional software developer.
+                    </p>
+
+                    <!-- Key highlights bar -->
+                    <div class="hero-quick-meta fade-in-up delay-3">
+                        <div class="meta-item">
+                            <i class="fa-solid fa-location-dot text-marigold"></i>
+                            <span>Karachi, Pakistan</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fa-solid fa-graduation-cap text-marigold"></i>
+                            <span>BS Software Engineering (2nd Year)</span>
+                        </div>
+                        <div class="meta-item">
+                            <i class="fa-solid fa-chalkboard-user text-marigold"></i>
+                            <span>3 Yrs Teaching Experience</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-actions fade-in-up delay-4 d-flex flex-wrap gap-3 mt-4">
+                        <a href="#projects" class="btn btn-primary-marigold">
+                            <i class="fa-solid fa-code me-2"></i>Explore My Work
+                        </a>
+                        <a href="assets/Bushra_Shahid_Resume.pdf" download="Bushra_Shahid_Resume.pdf" class="btn btn-outline-aubergine">
+                            <i class="fa-solid fa-file-arrow-down me-2"></i>Download Resume
+                        </a>
+                    </div>
+
+                    <!-- Social / Contact Quick Bar -->
+                    <div class="hero-social-links fade-in-up delay-4 mt-4 pt-2">
+                        <span class="social-label me-3">Connect:</span>
+                        <a href="mailto:bushrashahid732@gmail.com" class="social-icon" title="Email Bushra" aria-label="Send Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
+                        <a href="tel:03100113842" class="social-icon" title="Phone: 0310-0113842" aria-label="Call Bushra">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                        <a href="https://wa.me/923100113842" target="_blank" rel="noopener noreferrer" class="social-icon" title="WhatsApp Bushra" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="GitHub" aria-label="GitHub Profile">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon" title="LinkedIn" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Character & Eye Tracking -->
+                <div class="col-lg-6 hero-visual-col order-1 order-lg-2 mb-4 mb-lg-0 text-center">
+                    <div class="character-stage fade-in-up delay-2" id="characterStage">
+                        
+                        <!-- Floating Orbit Badges -->
+                        <div class="floating-badge badge-code" title="Web Dev">
+                            <i class="fa-solid fa-code text-marigold"></i>
+                            <span>&lt;Coder/&gt;</span>
+                        </div>
+                        <div class="floating-badge badge-ai" title="Applied AI">
+                            <i class="fa-solid fa-brain text-marigold"></i>
+                            <span>AI & Prompting</span>
+                        </div>
+                        <div class="floating-badge badge-teaching" title="Experience">
+                            <i class="fa-solid fa-award text-marigold"></i>
+                            <span>TCF Award Nominee</span>
+                        </div>
+                        <div class="floating-badge badge-cs" title="Computer Science">
+                            <i class="fa-solid fa-laptop-code text-marigold"></i>
+                            <span>OOP &amp; DSA</span>
+                        </div>
+
+                        <!-- Glow Backdrop Circle -->
+                        <div class="character-glow-ring"></div>
+
+                        <!-- Main Animated Developer Illustration Container -->
+                        <div class="character-card hero-illustration-card" id="characterCard">
+                            <div class="character-illustration-wrapper">
+                                <img src="assets/images/bushra-hero.png" 
+                                     alt="Bushra Shahid - Software Engineering Student &amp; Aspiring Developer" 
+                                     class="hero-developer-img img-fluid" 
+                                     id="heroDeveloperImg">
+                            </div>
+
+                            <!-- Interactive Developer Status Pill -->
+                            <div class="interactive-hint">
+                                <span class="pulse-dot me-2"></span>
+                                <span class="hint-text">Bushra Shahid &bull; Aspiring Software Developer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Scroll down indicator -->
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll to About section">
+            <span class="scroll-mouse">
+                <span class="scroll-wheel"></span>
+            </span>
+            <span class="scroll-text">Scroll Down</span>
+            <i class="fa-solid fa-chevron-down mt-1"></i>
+        </a>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section class="section-padding about-section" id="about">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-user-astronaut text-marigold me-2"></i>Get To Know Me
+                </span>
+                <h2 class="section-title">About Bushra Shahid</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="row align-items-center g-5">
+                
+                <!-- Left Column: Profile Card & Quick Info -->
+                <div class="col-lg-5">
+                    <div class="about-card-wrapper">
+                        <div class="about-profile-card">
+                            <div class="profile-header d-flex align-items-center">
+                                <div class="profile-avatar-badge">
+                                    <span class="initials">BS</span>
+                                    <span class="online-indicator" title="Available for opportunities"></span>
+                                </div>
+                                <div class="ms-3">
+                                    <h3 class="profile-name mb-0">Bushra Shahid</h3>
+                                    <span class="profile-role text-marigold">Aspiring Software Developer</span>
+                                </div>
+                            </div>
+
+                            <div class="profile-divider"></div>
+
+                            <ul class="profile-details-list list-unstyled mb-4">
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-location-dot text-marigold me-2"></i>Location:</span>
+                                    <span class="detail-value">Karachi, Pakistan</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-graduation-cap text-marigold me-2"></i>Education:</span>
+                                    <span class="detail-value">BS Software Engineering</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-calendar-check text-marigold me-2"></i>Academic Status:</span>
+                                    <span class="detail-value">2nd Year (2023 – Present)</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-briefcase text-marigold me-2"></i>Teaching Exp:</span>
+                                    <span class="detail-value">~3 Years (2022 – 2025)</span>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-envelope text-marigold me-2"></i>Email:</span>
+                                    <a href="mailto:bushrashahid732@gmail.com" class="detail-link">bushrashahid732@gmail.com</a>
+                                </li>
+                                <li>
+                                    <span class="detail-label"><i class="fa-solid fa-phone text-marigold me-2"></i>Phone:</span>
+                                    <a href="tel:03100113842" class="detail-link">0310-0113842</a>
+                                </li>
+                            </ul>
+
+                            <!-- Languages Spoken -->
+                            <div class="profile-languages">
+                                <h4 class="languages-title mb-3">
+                                    <i class="fa-solid fa-language text-marigold me-2"></i>Languages
+                                </h4>
+                                <div class="lang-item mb-2">
+                                    <div class="d-flex justify-content-between mb-1">
+                                        <span class="lang-name">Urdu</span>
+                                        <span class="lang-level text-marigold">Native</span>
+                                    </div>
+                                    <div class="progress-bar-wrap">
+                                        <div class="progress-fill" style="width: 100%;"></div>
+                                    </div>
+                                </div>
+                                <div class="lang-item">
+                                    <div class="d-flex justify-content-between mb-1">
+                                        <span class="lang-name">English</span>
+                                        <span class="lang-level text-marigold">Intermediate</span>
+                                    </div>
+                                    <div class="progress-bar-wrap">
+                                        <div class="progress-fill" style="width: 75%;"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Narrative & Key Highlights -->
+                <div class="col-lg-7">
+                    <div class="about-narrative">
+                        <h3 class="about-heading mb-3">
+                            Building a Resilient Foundation in Software Engineering
+                        </h3>
+
+                        <!-- Resume Verbatim Content -->
+                        <div class="narrative-quote-box mb-4">
+                            <p class="narrative-text">
+                                "I'm Bushra Shahid, a second-year Software Engineering student from Karachi, Pakistan. I am an aspiring software developer with a growing foundation in programming, web development, databases and applied AI."
+                            </p>
+                            <p class="narrative-text">
+                                "Alongside my academic journey, I have approximately three years of professional teaching experience. This experience has strengthened my communication, organization, patience, teamwork and problem-solving skills."
+                            </p>
+                            <p class="narrative-text mb-0">
+                                "I am passionate about learning new technologies, improving my technical abilities and gaining practical experience in the software industry."
+                            </p>
+                        </div>
+
+                        <!-- 3 Animated Statistics Cards -->
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4 col-sm-6">
+                                <div class="stat-card" data-counter="3">
+                                    <div class="stat-icon-wrap">
+                                        <i class="fa-solid fa-chalkboard-user"></i>
+                                    </div>
+                                    <div class="stat-number"><span class="counter">3</span> Years</div>
+                                    <div class="stat-label">Teaching Experience</div>
+                                    <span class="stat-detail">Classroom Leadership</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-6">
+                                <div class="stat-card" data-counter="2">
+                                    <div class="stat-icon-wrap">
+                                        <i class="fa-solid fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="stat-number"><span class="counter">2</span>nd Year</div>
+                                    <div class="stat-label">Software Engineering</div>
+                                    <span class="stat-detail">Active Coursework</span>
+                                </div>
+                            </div>
+                            <div class="col-md-4 col-sm-12">
+                                <div class="stat-card" data-counter="6">
+                                    <div class="stat-icon-wrap">
+                                        <i class="fa-solid fa-certificate"></i>
+                                    </div>
+                                    <div class="stat-number"><span class="counter">6</span>+</div>
+                                    <div class="stat-label">Certifications &amp; Courses</div>
+                                    <span class="stat-detail">Google &amp; Coursera</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Core Strengths from Resume -->
+                        <div class="strengths-box">
+                            <h4 class="strengths-title mb-3">
+                                <i class="fa-solid fa-star text-marigold me-2"></i>Key Professional Strengths
+                            </h4>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-bolt text-marigold me-1"></i> Fast Learner &amp; Adaptable
+                                </span>
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-clock text-marigold me-1"></i> Hardworking &amp; Punctual
+                                </span>
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-users text-marigold me-1"></i> Collaborative Team Player
+                                </span>
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-bullseye text-marigold me-1"></i> Takes Direction from Seniors
+                                </span>
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-shield-halved text-marigold me-1"></i> Proven 3-Year Reliability
+                                </span>
+                                <span class="strength-tag">
+                                    <i class="fa-solid fa-comments text-marigold me-1"></i> Empathetic Communication
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION – 3D STACKED CARD CAROUSEL -->
+    <section class="section-padding skills-section" id="skills">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-4">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-cubes-stacked text-marigold me-2"></i>Capabilities &amp; Growth
+                </span>
+                <h2 class="section-title">Technical &amp; Professional Skills</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Explore my technical toolkit, computer science foundations, and soft skills through this interactive 3D stacked deck.
+                </p>
+                <div class="legend-bar mt-2">
+                    <span class="legend-item"><span class="badge-status-dot completed"></span> Completed / Proficient</span>
+                    <span class="legend-item"><span class="badge-status-dot learning"></span> Currently Studying / In Progress</span>
+                </div>
+            </div>
+
+            <!-- 3D Stacked Carousel Container -->
+            <div class="skills-carousel-viewport">
+                
+                <!-- Navigation Controls -->
+                <button class="carousel-nav-btn prev-btn" id="carouselPrevBtn" aria-label="Previous Skill Card">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="carousel-nav-btn next-btn" id="carouselNextBtn" aria-label="Next Skill Card">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <!-- Cards Deck -->
+                <div class="skills-deck" id="skillsDeck">
+                    
+                    <!-- CARD 1: PROGRAMMING & COMPUTER SCIENCE -->
+                    <div class="skill-card-3d" data-index="0">
+                        <div class="card-inner">
+                            <div class="card-header-visual">
+                                <div class="card-icon-circle">
+                                    <i class="fa-solid fa-terminal"></i>
+                                </div>
+                                <div class="card-title-group">
+                                    <span class="card-category">Core Foundations</span>
+                                    <h3 class="card-title">Programming &amp; CS</h3>
+                                </div>
+                                <span class="card-index-tag">01 / 05</span>
+                            </div>
+
+                            <div class="card-body-content">
+                                <p class="card-desc">Academic foundations in algorithmic problem solving, software paradigms, and data structures.</p>
+                                
+                                <div class="skill-items-list">
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-code text-marigold me-2"></i>
+                                            <span class="skill-name">Programming Fundamentals</span>
+                                        </div>
+                                        <span class="status-badge completed">Completed</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-shapes text-marigold me-2"></i>
+                                            <span class="skill-name">Object-Oriented Programming (OOP)</span>
+                                        </div>
+                                        <span class="status-badge learning">Currently Studying</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-network-wired text-marigold me-2"></i>
+                                            <span class="skill-name">Data Structures &amp; Algorithms (DSA)</span>
+                                        </div>
+                                        <span class="status-badge learning">Currently Studying</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-database text-marigold me-2"></i>
+                                            <span class="skill-name">Database Management Systems (DBMS)</span>
+                                        </div>
+                                        <span class="status-badge learning">Currently Studying</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-footer-info">
+                                <i class="fa-solid fa-graduation-cap me-1 text-marigold"></i> Academic Coursework at BS Software Engineering
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2: WEB DEVELOPMENT -->
+                    <div class="skill-card-3d" data-index="1">
+                        <div class="card-inner">
+                            <div class="card-header-visual">
+                                <div class="card-icon-circle">
+                                    <i class="fa-solid fa-globe"></i>
+                                </div>
+                                <div class="card-title-group">
+                                    <span class="card-category">Frontend &amp; UI</span>
+                                    <h3 class="card-title">Web Development</h3>
+                                </div>
+                                <span class="card-index-tag">02 / 05</span>
+                            </div>
+
+                            <div class="card-body-content">
+                                <p class="card-desc">Building modern, responsive, and user-centric web interfaces through hands-on training.</p>
+                                
+                                <div class="skill-items-list">
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-brands fa-html5 text-marigold me-2"></i>
+                                            <span class="skill-name">HTML5</span>
+                                        </div>
+                                        <span class="status-badge completed">Learning / Applied</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-brands fa-css3-alt text-marigold me-2"></i>
+                                            <span class="skill-name">CSS3 &amp; Media Queries</span>
+                                        </div>
+                                        <span class="status-badge completed">Learning / Applied</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-brands fa-js text-marigold me-2"></i>
+                                            <span class="skill-name">JavaScript (ES6+)</span>
+                                        </div>
+                                        <span class="status-badge completed">Learning / Applied</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-brands fa-bootstrap text-marigold me-2"></i>
+                                            <span class="skill-name">Bootstrap 5</span>
+                                        </div>
+                                        <span class="status-badge completed">Learning / Applied</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-mobile-screen-button text-marigold me-2"></i>
+                                            <span class="skill-name">Responsive Web Design</span>
+                                        </div>
+                                        <span class="status-badge completed">Learning / Applied</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-school-flag text-marigold me-2"></i>
+                                            <span class="skill-name">Hunar Foundation Training</span>
+                                        </div>
+                                        <span class="status-badge learning">In Progress</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-footer-info">
+                                <i class="fa-solid fa-laptop-code me-1 text-marigold"></i> Active Certification Training at Hunar Foundation
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3: PRODUCTIVITY TOOLS -->
+                    <div class="skill-card-3d" data-index="2">
+                        <div class="card-inner">
+                            <div class="card-header-visual">
+                                <div class="card-icon-circle">
+                                    <i class="fa-solid fa-table-cells"></i>
+                                </div>
+                                <div class="card-title-group">
+                                    <span class="card-category">Organization &amp; Docs</span>
+                                    <h3 class="card-title">Productivity Tools</h3>
+                                </div>
+                                <span class="card-index-tag">03 / 05</span>
+                            </div>
+
+                            <div class="card-body-content">
+                                <p class="card-desc">Proficiency in document preparation, data spreadsheets, and educational administration.</p>
+                                
+                                <div class="skill-items-list">
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-file-word text-marigold me-2"></i>
+                                            <span class="skill-name">MS Word</span>
+                                        </div>
+                                        <span class="status-badge completed">Proficient</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-file-excel text-marigold me-2"></i>
+                                            <span class="skill-name">MS Excel</span>
+                                        </div>
+                                        <span class="status-badge completed">Proficient</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-file-lines text-marigold me-2"></i>
+                                            <span class="skill-name">Documentation &amp; Reporting</span>
+                                        </div>
+                                        <span class="status-badge completed">Proficient</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-folder-open text-marigold me-2"></i>
+                                            <span class="skill-name">Data Organization &amp; Records</span>
+                                        </div>
+                                        <span class="status-badge completed">Proficient</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-footer-info">
+                                <i class="fa-solid fa-check-double me-1 text-marigold"></i> Applied regularly in teaching and academic administration
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 4: ARTIFICIAL INTELLIGENCE -->
+                    <div class="skill-card-3d" data-index="3">
+                        <div class="card-inner">
+                            <div class="card-header-visual">
+                                <div class="card-icon-circle">
+                                    <i class="fa-solid fa-brain"></i>
+                                </div>
+                                <div class="card-title-group">
+                                    <span class="card-category">Emerging Tech</span>
+                                    <h3 class="card-title">Artificial Intelligence</h3>
+                                </div>
+                                <span class="card-index-tag">04 / 05</span>
+                            </div>
+
+                            <div class="card-body-content">
+                                <p class="card-desc">Practical grounding in prompt engineering, AI tools for productivity, and foundational machine learning concepts.</p>
+                                
+                                <div class="skill-items-list">
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-wand-magic-sparkles text-marigold me-2"></i>
+                                            <span class="skill-name">Prompt Engineering</span>
+                                        </div>
+                                        <span class="status-badge completed">Google Certified</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-robot text-marigold me-2"></i>
+                                            <span class="skill-name">AI Productivity Tools</span>
+                                        </div>
+                                        <span class="status-badge completed">Google Certified</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-microchip text-marigold me-2"></i>
+                                            <span class="skill-name">AI Fundamentals</span>
+                                        </div>
+                                        <span class="status-badge completed">Coursera Certified</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-lightbulb text-marigold me-2"></i>
+                                            <span class="skill-name">Applied AI in Software Dev</span>
+                                        </div>
+                                        <span class="status-badge learning">Active Practice</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-footer-info">
+                                <i class="fa-brands fa-google me-1 text-marigold"></i> Verified Google &amp; Coursera Specializations
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CARD 5: PROFESSIONAL SKILLS -->
+                    <div class="skill-card-3d" data-index="4">
+                        <div class="card-inner">
+                            <div class="card-header-visual">
+                                <div class="card-icon-circle">
+                                    <i class="fa-solid fa-handshake"></i>
+                                </div>
+                                <div class="card-title-group">
+                                    <span class="card-category">Interpersonal &amp; Workplace</span>
+                                    <h3 class="card-title">Professional Skills</h3>
+                                </div>
+                                <span class="card-index-tag">05 / 05</span>
+                            </div>
+
+                            <div class="card-body-content">
+                                <p class="card-desc">Transferable workplace strengths validated by 3 years of classroom leadership, communication, and teamwork.</p>
+                                
+                                <div class="skill-items-list">
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-comments text-marigold me-2"></i>
+                                            <span class="skill-name">Communication</span>
+                                        </div>
+                                        <span class="status-badge completed">Classroom Proven</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-people-group text-marigold me-2"></i>
+                                            <span class="skill-name">Teamwork &amp; Collaboration</span>
+                                        </div>
+                                        <span class="status-badge completed">Classroom Proven</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-stopwatch text-marigold me-2"></i>
+                                            <span class="skill-name">Time Management</span>
+                                        </div>
+                                        <span class="status-badge completed">Demonstrated</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-arrows-split-up-and-left text-marigold me-2"></i>
+                                            <span class="skill-name">Adaptability</span>
+                                        </div>
+                                        <span class="status-badge completed">Demonstrated</span>
+                                    </div>
+
+                                    <div class="skill-row">
+                                        <div class="skill-meta">
+                                            <i class="fa-solid fa-puzzle-piece text-marigold me-2"></i>
+                                            <span class="skill-name">Problem-Solving &amp; Patience</span>
+                                        </div>
+                                        <span class="status-badge completed">Demonstrated</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="card-footer-info">
+                                <i class="fa-solid fa-medal me-1 text-marigold"></i> Recognized with TCF Certificate of Appreciation (May 2024)
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Carousel Pagination Dots -->
+                <div class="carousel-indicators-custom" id="carouselIndicators">
+                    <button class="indicator-dot active" data-slide-to="0" aria-label="Slide 1"></button>
+                    <button class="indicator-dot" data-slide-to="1" aria-label="Slide 2"></button>
+                    <button class="indicator-dot" data-slide-to="2" aria-label="Slide 3"></button>
+                    <button class="indicator-dot" data-slide-to="3" aria-label="Slide 4"></button>
+                    <button class="indicator-dot" data-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+
+                <!-- Auto-play status indicator -->
+                <div class="carousel-status-hint">
+                    <i class="fa-solid fa-circle-play text-marigold me-1"></i>
+                    <span>Auto-rotating &bull; Hover card to pause</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="section-padding education-section" id="education">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-graduation-cap text-marigold me-2"></i>Academic Roadmap
+                </span>
+                <h2 class="section-title">Education &amp; Coursework</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Structured university training in Software Engineering principles, computer science theory, and development.
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    
+                    <!-- Vertical Timeline -->
+                    <div class="education-timeline">
+                        
+                        <!-- Timeline Item: Bachelor of Software Engineering -->
+                        <div class="timeline-block">
+                            <div class="timeline-marker">
+                                <div class="marker-dot"></div>
+                                <div class="marker-line"></div>
+                            </div>
+
+                            <div class="timeline-card">
+                                <div class="timeline-header d-flex flex-wrap justify-content-between align-items-start gap-2 mb-3">
+                                    <div>
+                                        <span class="degree-badge">Degree Program</span>
+                                        <h3 class="degree-title mt-2 mb-1">Bachelor of Software Engineering</h3>
+                                        <div class="institution-name text-marigold">
+                                            <i class="fa-solid fa-building-columns me-1"></i> University Studies &bull; Karachi, Pakistan
+                                        </div>
+                                    </div>
+                                    <div class="timeline-date-pill">
+                                        <i class="fa-regular fa-calendar-days me-1"></i> 2023 – Present
+                                        <span class="current-badge">Currently in 2nd Year</span>
+                                    </div>
+                                </div>
+
+                                <p class="timeline-summary">
+                                    Pursuing a rigorous Software Engineering degree focusing on foundational computing concepts, algorithmic efficiency, object-oriented software engineering principles, and database management.
+                                </p>
+
+                                <!-- Coursework Grid -->
+                                <div class="coursework-breakdown mt-4">
+                                    <h4 class="coursework-title mb-3">
+                                        <i class="fa-solid fa-book-bookmark text-marigold me-2"></i>Curriculum Breakdown
+                                    </h4>
+
+                                    <div class="row g-3">
+                                        
+                                        <!-- Completed Coursework -->
+                                        <div class="col-md-6">
+                                            <div class="course-group-card completed-group">
+                                                <div class="group-header d-flex align-items-center mb-2">
+                                                    <i class="fa-solid fa-circle-check text-marigold me-2"></i>
+                                                    <h5 class="mb-0">Completed Coursework</h5>
+                                                </div>
+                                                <ul class="course-list list-unstyled mb-0">
+                                                    <li>
+                                                        <div class="course-name">Programming Fundamentals</div>
+                                                        <div class="course-desc">Problem-solving, conditional statements, control loops, functions, arrays, memory basics, and structured coding practices.</div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                        <!-- Coursework In Progress -->
+                                        <div class="col-md-6">
+                                            <div class="course-group-card in-progress-group">
+                                                <div class="group-header d-flex align-items-center mb-2">
+                                                    <i class="fa-solid fa-spinner text-marigold me-2 fa-spin"></i>
+                                                    <h5 class="mb-0">Current Semester In Progress</h5>
+                                                </div>
+                                                <ul class="course-list list-unstyled mb-0">
+                                                    <li>
+                                                        <div class="course-name">Object-Oriented Programming (OOP)</div>
+                                                        <div class="course-desc">Encapsulation, inheritance, polymorphism, abstraction, class hierarchies, and modular software design.</div>
+                                                    </li>
+                                                    <li class="mt-2">
+                                                        <div class="course-name">Data Structures &amp; Algorithms (DSA)</div>
+                                                        <div class="course-desc">Stacks, queues, linked lists, trees, searching/sorting algorithms, and asymptotic time complexity (Big-O).</div>
+                                                    </li>
+                                                    <li class="mt-2">
+                                                        <div class="course-name">Database Management Systems (DBMS)</div>
+                                                        <div class="course-desc">Relational database modeling, ER diagrams, SQL query optimization, table normalization, and integrity constraints.</div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <!-- Key Takeaways -->
+                                <div class="timeline-footer mt-4 pt-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+                                    <div class="academic-focus">
+                                        <i class="fa-solid fa-lightbulb text-marigold me-1"></i>
+                                        <strong>Target:</strong> Software Engineering Internship &amp; Hands-on Industry Exposure
+                                    </div>
+                                    <div class="academic-tags d-flex gap-2">
+                                        <span class="sub-tag">Problem Solving</span>
+                                        <span class="sub-tag">Clean Architecture</span>
+                                        <span class="sub-tag">Data Modeling</span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROFESSIONAL EXPERIENCE SECTION -->
+    <section class="section-padding experience-section" id="experience">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-briefcase text-marigold me-2"></i>Career Background
+                </span>
+                <h2 class="section-title">Professional Experience</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Three years of dedicated professional experience providing exceptional leadership, structured execution, and communicative clarity.
+                </p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    
+                    <div class="experience-card">
+                        <div class="experience-top-bar d-flex flex-wrap justify-content-between align-items-start gap-3 mb-4">
+                            <div>
+                                <span class="role-badge">Professional Role</span>
+                                <h3 class="role-title mt-2 mb-1">Primary School Teacher</h3>
+                                <div class="role-org text-marigold">
+                                    <i class="fa-solid fa-school me-1"></i> Deena Munawar Mistry Campus, Kolachi, South, Karachi
+                                </div>
+                                <div class="role-sub-org text-muted small mt-1">
+                                    The Citizens Foundation (TCF)
+                                </div>
+                            </div>
+                            <div class="role-duration-pill">
+                                <i class="fa-regular fa-clock me-1"></i> 2022 – 2025
+                                <span class="duration-highlight">Approx. 3 Years</span>
+                            </div>
+                        </div>
+
+                        <!-- Achievements & Responsibilities from Resume -->
+                        <div class="experience-points mb-4">
+                            <h4 class="points-header mb-3">
+                                <i class="fa-solid fa-circle-check text-marigold me-2"></i>Key Contributions &amp; Achievements
+                            </h4>
+                            
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <div class="point-item">
+                                        <div class="point-icon"><i class="fa-solid fa-chalkboard"></i></div>
+                                        <div class="point-text">
+                                            <strong>Concept Simplification:</strong> Delivered daily lessons to primary-level students, adapting teaching methods to different learning styles and simplifying complex concepts for young learners.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="point-item">
+                                        <div class="point-icon"><i class="fa-solid fa-award"></i></div>
+                                        <div class="point-text">
+                                            <strong>Award Nomination:</strong> Nominated for the <em>Best Annual Teacher Award</em> for the 2024–2025 academic year in recognition of exceptional performance and dedication.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="point-item">
+                                        <div class="point-icon"><i class="fa-solid fa-certificate"></i></div>
+                                        <div class="point-text">
+                                            <strong>Values Appreciation:</strong> Received a <em>Certificate of Appreciation</em> for outstanding embodiment of TCF's core values and behaviors, including sincerity and commitment (May 2024).
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="point-item">
+                                        <div class="point-icon"><i class="fa-solid fa-clipboard-check"></i></div>
+                                        <div class="point-text">
+                                            <strong>100% Training Attendance:</strong> Maintained 100% attendance in TCF's In-Service Training for Teachers (INSET) — Content and Pedagogy (2024), reflecting strong commitment and consistency.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-12">
+                                    <div class="point-item">
+                                        <div class="point-icon"><i class="fa-solid fa-users-gear"></i></div>
+                                        <div class="point-text">
+                                            <strong>Operations &amp; Stakeholder Management:</strong> Managed classroom operations, communicated regularly with parents and school administration, and contributed to a positive, structured learning environment.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Transferable Engineering Value Banner -->
+                        <div class="transferable-box">
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fa-solid fa-arrow-right-arrow-left text-marigold me-2"></i>
+                                <h5 class="mb-0 text-marigold">How This Translates into Software Engineering:</h5>
+                            </div>
+                            <p class="mb-0">
+                                "Built strong communication, patience, time-management, and multitasking skills — directly transferable to collaborative, deadline-driven software development environments."
+                            </p>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS & TRAINING SECTION -->
+    <section class="section-padding certifications-section" id="certifications">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-award text-marigold me-2"></i>Continuous Learning
+                </span>
+                <h2 class="section-title">Certifications &amp; Training</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Industry-recognized certifications and intensive technical training from Google, Coursera, and Hunar Foundation.
+                </p>
+            </div>
+
+            <!-- Certification Filter Buttons -->
+            <div class="cert-filters text-center mb-4">
+                <button class="filter-btn active" data-filter="all">All Credentials (6)</button>
+                <button class="filter-btn" data-filter="google">Google &amp; AI (4)</button>
+                <button class="filter-btn" data-filter="dev">Development &amp; Web (1)</button>
+                <button class="filter-btn" data-filter="agile">Project Management (1)</button>
+            </div>
+
+            <!-- Certifications Grid -->
+            <div class="row g-4" id="certificationsGrid">
+                
+                <!-- CERT 1: Discover the Art of Prompting -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="google">
+                    <div class="cert-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge google-badge">
+                                <i class="fa-brands fa-google me-1"></i> Google
+                            </div>
+                            <span class="cert-date">Aug 2024</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+
+                        <h3 class="cert-title">Discover the Art of Prompting</h3>
+                        <p class="cert-issuer">Google, offered via Coursera</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Advanced LLM Prompt Structuring</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Context &amp; Constraint Engineering</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>AI Output Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CERT 2: Introduction to AI -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="google">
+                    <div class="cert-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge google-badge">
+                                <i class="fa-brands fa-google me-1"></i> Google
+                            </div>
+                            <span class="cert-date">Verified</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+
+                        <h3 class="cert-title">Introduction to AI</h3>
+                        <p class="cert-issuer">Google, offered via Coursera</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>AI Fundamentals &amp; Taxonomy</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Machine Learning Basics</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Ethical AI Application Principles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CERT 3: Maximize Your Productivity with AI Tools -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="google">
+                    <div class="cert-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge google-badge">
+                                <i class="fa-brands fa-google me-1"></i> Google
+                            </div>
+                            <span class="cert-date">Verified</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-bolt-lightning"></i>
+                        </div>
+
+                        <h3 class="cert-title">Maximize Your Productivity with AI Tools</h3>
+                        <p class="cert-issuer">Google, offered via Coursera</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>AI-Driven Workflow Automation</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Research &amp; Writing Acceleration</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Practical Generative AI Tools</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CERT 4: AI Fundamentals -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="google">
+                    <div class="cert-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge coursera-badge">
+                                <i class="fa-solid fa-certificate me-1"></i> Coursera
+                            </div>
+                            <span class="cert-date">Verified</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+
+                        <h3 class="cert-title">AI Fundamentals</h3>
+                        <p class="cert-issuer">Offered via Coursera</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Core Artificial Intelligence Concepts</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Algorithm Paradigms &amp; Patterns</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Applied AI in Modern Computing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CERT 5: Agile Project Management -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="agile">
+                    <div class="cert-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge coursera-badge">
+                                <i class="fa-solid fa-diagram-project me-1"></i> Coursera
+                            </div>
+                            <span class="cert-date">Verified</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-arrows-spin"></i>
+                        </div>
+
+                        <h3 class="cert-title">Agile Project Management</h3>
+                        <p class="cert-issuer">Offered via Coursera</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Scrum &amp; Sprint Planning</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Iterative Software Development</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Cross-Functional Team Collaboration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CERT 6: Web Development – Hunar Foundation (In Progress) -->
+                <div class="col-lg-4 col-md-6 cert-item" data-category="dev">
+                    <div class="cert-card in-progress-card">
+                        <div class="cert-card-top d-flex justify-content-between align-items-start">
+                            <div class="cert-provider-badge hunar-badge">
+                                <i class="fa-solid fa-laptop-code me-1"></i> Hunar Foundation
+                            </div>
+                            <span class="cert-date in-progress-tag">In Progress</span>
+                        </div>
+
+                        <div class="cert-icon-center">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+
+                        <h3 class="cert-title">Web Development</h3>
+                        <p class="cert-issuer">Hunar Foundation Technical Training</p>
+
+                        <div class="cert-divider"></div>
+
+                        <ul class="cert-skills-list list-unstyled mb-0">
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Responsive HTML5, CSS3, Flexbox &amp; Grid</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Modern JavaScript &amp; DOM Manipulation</li>
+                            <li><i class="fa-solid fa-check text-marigold me-2"></i>Bootstrap 5 Responsive Architecture</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section-padding projects-section" id="projects">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-laptop-code text-marigold me-2"></i>Practical Implementation
+                </span>
+                <h2 class="section-title">Projects &amp; Academic Work</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Practical applications developed through Software Engineering coursework, Hunar Foundation training, and self-directed web development.
+                </p>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="row g-4">
+                
+                <!-- PROJECT 1: Bushra Shahid Portfolio (Featured) -->
+                <div class="col-lg-6">
+                    <div class="project-card featured-project">
+                        <div class="project-header">
+                            <div class="project-badge">
+                                <i class="fa-solid fa-star text-marigold me-1"></i> Featured Portfolio
+                            </div>
+                            <span class="project-status">Live Project</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Bushra Shahid – Interactive Developer Portfolio</h3>
+                            <p class="project-description">
+                                A modern, fully responsive personal portfolio featuring dynamic Dark/Light mode, interactive mouse-tracking SVG character illustration, and a 3D stacked skills carousel built with pure Vanilla JavaScript and CSS transforms.
+                            </p>
+
+                            <div class="project-highlights mb-3">
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Interactive Eye Tracking</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> 3D Stacked Carousel</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Dark / Light Theme</span>
+                            </div>
+
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3 Variables</span>
+                                <span class="tech-tag">Vanilla JS</span>
+                                <span class="tech-tag">Bootstrap 5</span>
+                                <span class="tech-tag">jQuery</span>
+                            </div>
+                        </div>
+
+                        <div class="project-footer d-flex justify-content-between align-items-center">
+                            <span class="project-type"><i class="fa-solid fa-globe me-1"></i> Web Development</span>
+                            <div class="project-links">
+                                <a href="#hero" class="btn-project-link" title="Live Preview">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: Academic Database Management System (DBMS) -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-badge">
+                                <i class="fa-solid fa-database text-marigold me-1"></i> Academic Coursework
+                            </div>
+                            <span class="project-status learning-tag">In Progress (Semester 4)</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Student &amp; Course Management Database</h3>
+                            <p class="project-description">
+                                Relational database schema design developed as part of DBMS coursework. Includes Entity-Relationship (ER) diagrams, 3NF normalization, relational integrity constraints, and optimized SQL queries for student enrollment tracking.
+                            </p>
+
+                            <div class="project-highlights mb-3">
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Relational ER Modeling</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> 3NF Normalization</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> SQL Queries &amp; Joins</span>
+                            </div>
+
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">Relational Modeling</span>
+                                <span class="tech-tag">DBMS</span>
+                                <span class="tech-tag">ER Diagrams</span>
+                            </div>
+                        </div>
+
+                        <div class="project-footer d-flex justify-content-between align-items-center">
+                            <span class="project-type"><i class="fa-solid fa-graduation-cap me-1"></i> Database Systems</span>
+                            <span class="text-marigold small"><i class="fa-solid fa-clock me-1"></i> Coursework Project</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: OOP & DSA Showcase -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-badge">
+                                <i class="fa-solid fa-diagram-project text-marigold me-1"></i> Academic Computing
+                            </div>
+                            <span class="project-status learning-tag">In Progress</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Object-Oriented &amp; Algorithmic Demonstrations</h3>
+                            <p class="project-description">
+                                A collection of modular programming exercises applying OOP principles (encapsulation, inheritance, polymorphism) and foundational data structures (stacks, queues, linked lists) with algorithmic problem analysis.
+                            </p>
+
+                            <div class="project-highlights mb-3">
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> OOP Class Hierarchies</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Data Structures</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Algorithmic Complexity</span>
+                            </div>
+
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag">OOP Concepts</span>
+                                <span class="tech-tag">Data Structures</span>
+                                <span class="tech-tag">Algorithms</span>
+                                <span class="tech-tag">Problem Solving</span>
+                            </div>
+                        </div>
+
+                        <div class="project-footer d-flex justify-content-between align-items-center">
+                            <span class="project-type"><i class="fa-solid fa-laptop-code me-1"></i> Computer Science</span>
+                            <span class="text-marigold small"><i class="fa-solid fa-clock me-1"></i> University Lab Work</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: Hunar Foundation Web Applications -->
+                <div class="col-lg-6">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-badge">
+                                <i class="fa-solid fa-school-flag text-marigold me-1"></i> Technical Training
+                            </div>
+                            <span class="project-status">Training Track</span>
+                        </div>
+
+                        <div class="project-body">
+                            <h3 class="project-title">Responsive UI &amp; Web Component Lab</h3>
+                            <p class="project-description">
+                                Interactive web components, accessible navigation patterns, responsive mobile-first grid layouts, and dynamic DOM interactions built during the Hunar Foundation Web Development course.
+                            </p>
+
+                            <div class="project-highlights mb-3">
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Mobile-First Layouts</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> DOM Events &amp; Forms</span>
+                                <span class="highlight-item"><i class="fa-solid fa-check text-marigold me-1"></i> Cross-Browser Testing</span>
+                            </div>
+
+                            <div class="tech-stack-tags">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Bootstrap 5</span>
+                            </div>
+                        </div>
+
+                        <div class="project-footer d-flex justify-content-between align-items-center">
+                            <span class="project-type"><i class="fa-solid fa-code me-1"></i> Hunar Training</span>
+                            <span class="text-marigold small"><i class="fa-solid fa-circle-check me-1"></i> Hands-on Practice</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section-padding contact-section" id="contact">
+        <div class="container">
+            
+            <!-- Section Header -->
+            <div class="section-header text-center mb-5">
+                <span class="section-subtitle">
+                    <i class="fa-solid fa-paper-plane text-marigold me-2"></i>Get In Touch
+                </span>
+                <h2 class="section-title">Contact &amp; Connect</h2>
+                <div class="title-underline"></div>
+                <p class="section-description mx-auto mt-3">
+                    Interested in discussing software engineering internship opportunities, academic collaboration, or just want to say hello? I'd love to connect!
+                </p>
+            </div>
+
+            <div class="row g-5">
+                
+                <!-- Left Column: Contact Cards -->
+                <div class="col-lg-5">
+                    <div class="contact-info-panel">
+                        <h3 class="panel-heading mb-4">Contact Information</h3>
+
+                        <!-- Info Card 1: Email -->
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-type">Direct Email</span>
+                                <a href="mailto:bushrashahid732@gmail.com" class="contact-value">bushrashahid732@gmail.com</a>
+                                <span class="contact-sub">Available for inquiries</span>
+                            </div>
+                        </div>
+
+                        <!-- Info Card 2: Phone -->
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-type">Phone &amp; WhatsApp</span>
+                                <a href="tel:03100113842" class="contact-value">0310-0113842</a>
+                                <span class="contact-sub">Mon – Sat (Karachi, PK)</span>
+                            </div>
+                        </div>
+
+                        <!-- Info Card 3: Location -->
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-details">
+                                <span class="contact-type">Location</span>
+                                <span class="contact-value">Karachi, Pakistan</span>
+                                <span class="contact-sub">Open to onsite &amp; remote roles</span>
+                            </div>
+                        </div>
+
+                        <!-- Quick WhatsApp CTA -->
+                        <div class="whatsapp-cta-card mt-4 p-4 text-center">
+                            <i class="fa-brands fa-whatsapp whatsapp-icon mb-2"></i>
+                            <h4 class="mb-1">Quick Message on WhatsApp</h4>
+                            <p class="small text-muted mb-3">Feel free to reach out directly via WhatsApp for fast responses.</p>
+                            <a href="https://wa.me/923100113842" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                                <i class="fa-brands fa-whatsapp me-2"></i>Message on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Interactive Contact Form -->
+                <div class="col-lg-7">
+                    <div class="contact-form-wrapper">
+                        <h3 class="panel-heading mb-2">Send Me a Message</h3>
+                        <p class="text-muted mb-4">Fill out the form below and I will get back to you promptly.</p>
+
+                        <form id="contactForm" novalidate>
+                            <div class="row g-3">
+                                
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="contactName" class="form-label">Your Name <span class="text-marigold">*</span></label>
+                                        <div class="input-with-icon">
+                                            <i class="fa-solid fa-user input-icon"></i>
+                                            <input type="text" class="form-control custom-input" id="contactName" placeholder="e.g. Sarah Ahmed" required>
+                                        </div>
+                                        <div class="invalid-feedback">Please enter your name.</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <div class="form-group">
+                                        <label for="contactEmail" class="form-label">Your Email <span class="text-marigold">*</span></label>
+                                        <div class="input-with-icon">
+                                            <i class="fa-solid fa-envelope input-icon"></i>
+                                            <input type="email" class="form-control custom-input" id="contactEmail" placeholder="e.g. name@example.com" required>
+                                        </div>
+                                        <div class="invalid-feedback">Please provide a valid email address.</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="contactSubject" class="form-label">Subject</label>
+                                        <div class="input-with-icon">
+                                            <i class="fa-solid fa-tag input-icon"></i>
+                                            <input type="text" class="form-control custom-input" id="contactSubject" placeholder="Internship Opportunity / Project Inquiry">
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12">
+                                    <div class="form-group">
+                                        <label for="contactMessage" class="form-label">Your Message <span class="text-marigold">*</span></label>
+                                        <div class="input-with-icon textarea-icon">
+                                            <i class="fa-solid fa-message input-icon"></i>
+                                            <textarea class="form-control custom-input" id="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                                        </div>
+                                        <div class="invalid-feedback">Please enter your message.</div>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary-marigold w-100 py-3" id="submitBtn">
+                                        <i class="fa-solid fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+
+                            </div>
+                        </form>
+
+                        <!-- Form Feedback Toast Message -->
+                        <div class="form-feedback-alert alert alert-success mt-4 d-none" id="formSuccessAlert" role="alert">
+                            <i class="fa-solid fa-circle-check me-2"></i>
+                            <strong>Thank you!</strong> Your message has been prepared. Bushra will respond to you shortly!
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-custom">
+        <div class="container">
+            <div class="row align-items-center py-4 g-3">
+                <div class="col-md-4 text-center text-md-start">
+                    <a href="#hero" class="footer-brand d-inline-flex align-items-center">
+                        <span class="brand-monogram">BS</span>
+                        <span class="ms-2 footer-name">Bushra Shahid</span>
+                    </a>
+                    <p class="footer-tagline mt-2 mb-0">Software Engineering Student &bull; Aspiring Developer</p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <ul class="footer-nav-links list-inline mb-0">
+                        <li class="list-inline-item"><a href="#about">About</a></li>
+                        <li class="list-inline-item">&bull;</li>
+                        <li class="list-inline-item"><a href="#skills">Skills</a></li>
+                        <li class="list-inline-item">&bull;</li>
+                        <li class="list-inline-item"><a href="#education">Education</a></li>
+                        <li class="list-inline-item">&bull;</li>
+                        <li class="list-inline-item"><a href="#experience">Experience</a></li>
+                        <li class="list-inline-item">&bull;</li>
+                        <li class="list-inline-item"><a href="#projects">Projects</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4 text-center text-md-end">
+                    <div class="footer-social-icons">
+                        <a href="mailto:bushrashahid732@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:03100113842" title="Call"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://wa.me/923100113842" target="_blank" rel="noopener noreferrer" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom-bar text-center py-3 border-top border-secondary-subtle">
+                <p class="small text-muted mb-0">
+                    &copy; 2026 Bushra Shahid. Crafted with passion, clean code, and interactive design.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Back to Top Button -->
+    <button class="back-to-top-btn" id="backToTopBtn" aria-label="Back to top" title="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- SCRIPTS -->
+    <!-- 1. jQuery 3.7.1 CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- 2. Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- 3. Custom JavaScript Modules -->
+    <script src="js/interactions.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

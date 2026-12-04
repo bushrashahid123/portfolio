@@ -1,0 +1,283 @@
+/* ==========================================================================
+   BUSHRA SHAHID PORTFOLIO - ANIMATIONS & TRANSITIONS (animations.css)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Eye Blinking & Facial Animation
+   -------------------------------------------------------------------------- */
+@keyframes naturalBlink {
+    0%, 94%, 98%, 100% {
+        transform: scaleY(0);
+        opacity: 0;
+    }
+    95%, 97% {
+        transform: scaleY(1);
+        opacity: 1;
+    }
+}
+
+.eyelid-blink {
+    transform-origin: 210px 190px;
+    animation: naturalBlink 4.8s infinite ease-in-out;
+}
+
+/* Eyebrow subtle movement on hover */
+@keyframes eyebrowWiggle {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-2px); }
+}
+
+.character-card:hover .eyebrow {
+    animation: eyebrowWiggle 2s infinite ease-in-out;
+}
+
+/* Subtle floating animation for hero developer illustration */
+@keyframes floatIllustration {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.hero-developer-img {
+    animation: floatIllustration 4.6s ease-in-out infinite;
+}
+
+/* --------------------------------------------------------------------------
+   2. Floating & Ambient Elements
+   -------------------------------------------------------------------------- */
+@keyframes floatSlow1 {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-12px) rotate(2deg);
+    }
+}
+
+@keyframes floatSlow2 {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(14px) rotate(-3deg);
+    }
+}
+
+@keyframes floatSlow3 {
+    0%, 100% {
+        transform: translate(0, 0) scale(1);
+    }
+    50% {
+        transform: translate(8px, -10px) scale(1.03);
+    }
+}
+
+.floating-badge.badge-code {
+    animation: floatSlow1 5.5s ease-in-out infinite;
+}
+
+.floating-badge.badge-ai {
+    animation: floatSlow2 6.2s ease-in-out infinite 0.8s;
+}
+
+.floating-badge.badge-teaching {
+    animation: floatSlow3 6.8s ease-in-out infinite 1.5s;
+}
+
+.floating-badge.badge-cs {
+    animation: floatSlow1 7.2s ease-in-out infinite 2.2s;
+}
+
+/* Ambient glow pulsation */
+@keyframes ambientPulse {
+    0%, 100% {
+        opacity: 0.35;
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.55;
+        transform: scale(1.12);
+    }
+}
+
+.ambient-glow.glow-1 {
+    animation: ambientPulse 8s ease-in-out infinite;
+}
+
+.ambient-glow.glow-2 {
+    animation: ambientPulse 9.5s ease-in-out infinite 2s;
+}
+
+/* Character glow ring animation */
+@keyframes ringSpin {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+.character-glow-ring {
+    animation: ringSpin 22s linear infinite;
+}
+
+/* --------------------------------------------------------------------------
+   3. Status Pulse Dot & Cursor Blink
+   -------------------------------------------------------------------------- */
+@keyframes pulseDot {
+    0% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(229, 165, 43, 0.7);
+    }
+    70% {
+        transform: scale(1);
+        box-shadow: 0 0 0 8px rgba(229, 165, 43, 0);
+    }
+    100% {
+        transform: scale(0.95);
+        box-shadow: 0 0 0 0 rgba(229, 165, 43, 0);
+    }
+}
+
+.pulse-dot {
+    animation: pulseDot 2s infinite;
+}
+
+.online-indicator {
+    animation: pulseDot 2.2s infinite;
+}
+
+/* Typing cursor blink */
+@keyframes cursorBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+.cursor-blink {
+    animation: cursorBlink 0.85s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   4. Entrance Fade-In-Up Stagger
+   -------------------------------------------------------------------------- */
+@keyframes fadeInUpKey {
+    from {
+        opacity: 0;
+        transform: translateY(28px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    animation: fadeInUpKey 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.fade-in-up.delay-1 { animation-delay: 0.15s; }
+.fade-in-up.delay-2 { animation-delay: 0.3s; }
+.fade-in-up.delay-3 { animation-delay: 0.45s; }
+.fade-in-up.delay-4 { animation-delay: 0.6s; }
+
+/* --------------------------------------------------------------------------
+   5. Scroll-down bounce
+   -------------------------------------------------------------------------- */
+@keyframes scrollWheelMove {
+    0% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    80% {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(0);
+    }
+}
+
+.scroll-wheel {
+    animation: scrollWheelMove 2.2s infinite ease-out;
+}
+
+@keyframes bounceSlow {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-8px);
+    }
+    60% {
+        transform: translateY(-4px);
+    }
+}
+
+.scroll-down-indicator {
+    animation: bounceSlow 3.5s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   6. Timeline Pulse Node
+   -------------------------------------------------------------------------- */
+@keyframes markerPulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(229, 165, 43, 0.6);
+    }
+    70% {
+        box-shadow: 0 0 0 10px rgba(229, 165, 43, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(229, 165, 43, 0);
+    }
+}
+
+.marker-dot {
+    animation: markerPulse 2.5s infinite;
+}
+
+/* --------------------------------------------------------------------------
+   7. Smooth Theme Transitions
+   -------------------------------------------------------------------------- */
+body,
+.custom-navbar,
+.about-section,
+.skills-section,
+.education-section,
+.experience-section,
+.certifications-section,
+.projects-section,
+.contact-section,
+.footer-custom,
+.skill-card-3d .card-inner,
+.about-profile-card,
+.stat-card,
+.timeline-card,
+.experience-card,
+.cert-card,
+.project-card,
+.contact-card,
+.contact-form-wrapper {
+    transition: background-color 0.45s cubic-bezier(0.2, 0, 0, 1),
+                color 0.45s cubic-bezier(0.2, 0, 0, 1),
+                border-color 0.45s cubic-bezier(0.2, 0, 0, 1),
+                box-shadow 0.45s cubic-bezier(0.2, 0, 0, 1);
+}
+
+/* --------------------------------------------------------------------------
+   8. Shimmer Hover on Featured Elements
+   -------------------------------------------------------------------------- */
+@keyframes shimmerGlow {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.btn-primary-marigold:hover {
+    box-shadow: 0 8px 24px rgba(229, 165, 43, 0.4);
+    transform: translateY(-2px);
+}

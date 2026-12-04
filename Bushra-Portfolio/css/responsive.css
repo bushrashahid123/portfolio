@@ -1,0 +1,323 @@
+/* ==========================================================================
+   BUSHRA SHAHID PORTFOLIO - RESPONSIVE STYLES (responsive.css)
+   ========================================================================== */
+
+/* Large Tablets & Small Desktops (max-width: 1199px) */
+@media (max-width: 1199px) {
+    .hero-name {
+        font-size: 3.2rem;
+    }
+
+    .character-stage {
+        max-width: 380px;
+    }
+
+    .hero-developer-img {
+        max-height: 380px;
+    }
+
+    .character-glow-ring {
+        width: 360px;
+        height: 360px;
+    }
+
+    .skill-card-3d {
+        width: 440px;
+        margin-left: -220px;
+    }
+
+    .skill-card-3d.next-1 {
+        transform: translate3d(200px, 0, -100px) scale(0.88) rotateY(-16deg);
+    }
+
+    .skill-card-3d.prev-1 {
+        transform: translate3d(-200px, 0, -100px) scale(0.88) rotateY(16deg);
+    }
+
+    .skill-card-3d.next-2 {
+        transform: translate3d(320px, 0, -200px) scale(0.75) rotateY(-25deg);
+    }
+
+    .skill-card-3d.prev-2 {
+        transform: translate3d(-320px, 0, -200px) scale(0.75) rotateY(25deg);
+    }
+}
+
+/* Tablets (max-width: 991px) */
+@media (max-width: 991px) {
+    .custom-navbar .navbar-collapse {
+        background-color: var(--navbar-bg);
+        border: 1px solid var(--border-color);
+        border-radius: var(--radius-lg);
+        padding: 24px 20px;
+        margin-top: 14px;
+        box-shadow: 0 16px 40px var(--shadow-color);
+        backdrop-filter: blur(16px);
+    }
+
+    .custom-navbar .nav-link {
+        padding: 10px 16px !important;
+        border-radius: var(--radius-sm);
+    }
+
+    .custom-navbar .nav-link:hover {
+        background: var(--accent-subtle);
+    }
+
+    .custom-navbar .nav-link.active::after {
+        display: none;
+    }
+
+    .custom-navbar .nav-link.active {
+        background: var(--accent-subtle);
+        border-left: 3px solid var(--accent);
+    }
+
+    .hero-section {
+        padding-top: calc(var(--nav-height) + 40px);
+        text-align: center;
+    }
+
+    .hero-badge-wrapper {
+        justify-content: center;
+    }
+
+    .hero-name {
+        font-size: 2.8rem;
+    }
+
+    .hero-title-box {
+        justify-content: center;
+    }
+
+    .hero-bio {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-quick-meta {
+        justify-content: center;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-social-links {
+        justify-content: center;
+    }
+
+    .character-stage {
+        margin: 20px auto 40px;
+    }
+
+    .hero-developer-img {
+        max-height: 350px;
+    }
+
+    .section-padding {
+        padding: 80px 0;
+    }
+
+    .section-title {
+        font-size: 2.1rem;
+    }
+
+    /* 3D Carousel on Tablets */
+    .skills-carousel-viewport {
+        height: 500px;
+    }
+
+    .skill-card-3d {
+        width: 380px;
+        margin-left: -190px;
+    }
+
+    .skill-card-3d .card-inner {
+        height: 460px;
+        padding: 24px 20px;
+    }
+
+    .skill-card-3d.next-1 {
+        transform: translate3d(140px, 0, -90px) scale(0.85) rotateY(-14deg);
+        opacity: 0.6;
+    }
+
+    .skill-card-3d.prev-1 {
+        transform: translate3d(-140px, 0, -90px) scale(0.85) rotateY(14deg);
+        opacity: 0.6;
+    }
+
+    .skill-card-3d.next-2,
+    .skill-card-3d.prev-2 {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .carousel-nav-btn.prev-btn { left: 4px; }
+    .carousel-nav-btn.next-btn { right: 4px; }
+}
+
+/* Mobile Devices (max-width: 767px) */
+@media (max-width: 767px) {
+    .hero-name {
+        font-size: 2.3rem;
+    }
+
+    .hero-title-box {
+        font-size: 1.15rem;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .character-stage {
+        max-width: 310px;
+    }
+
+    .hero-developer-img {
+        max-height: 290px;
+    }
+
+    .character-card {
+        padding: 16px 14px 14px;
+        border-radius: 28px;
+    }
+
+    .character-glow-ring {
+        width: 290px;
+        height: 290px;
+    }
+
+    /* Reposition floating badges on mobile */
+    .floating-badge {
+        font-size: 0.72rem;
+        padding: 5px 12px;
+    }
+
+    .floating-badge.badge-code {
+        top: -8px;
+        left: -10px;
+    }
+
+    .floating-badge.badge-ai {
+        top: 20px;
+        right: -10px;
+    }
+
+    .floating-badge.badge-teaching {
+        bottom: 50px;
+        left: -15px;
+    }
+
+    .floating-badge.badge-cs {
+        bottom: 20px;
+        right: -10px;
+    }
+
+    /* 3D Carousel Mobile */
+    .skills-carousel-viewport {
+        height: 520px;
+    }
+
+    .skill-card-3d {
+        width: 320px;
+        max-width: 88vw;
+        margin-left: -160px;
+        margin-top: -240px;
+    }
+
+    .skill-card-3d .card-inner {
+        height: 470px;
+        padding: 20px 16px;
+    }
+
+    .skill-card-3d.next-1 {
+        transform: translate3d(70px, 0, -80px) scale(0.85) rotateY(-12deg);
+        opacity: 0.35;
+    }
+
+    .skill-card-3d.prev-1 {
+        transform: translate3d(-70px, 0, -80px) scale(0.85) rotateY(12deg);
+        opacity: 0.35;
+    }
+
+    .card-title {
+        font-size: 1.2rem;
+    }
+
+    .skill-row {
+        font-size: 0.82rem;
+        padding: 7px 10px;
+    }
+
+    .status-badge {
+        font-size: 0.68rem;
+    }
+
+    /* Timeline mobile */
+    .timeline-block {
+        gap: 16px;
+    }
+
+    .timeline-card {
+        padding: 24px 18px;
+    }
+
+    .degree-title {
+        font-size: 1.35rem;
+    }
+
+    /* Experience Card */
+    .experience-card {
+        padding: 26px 20px;
+    }
+
+    .role-title {
+        font-size: 1.4rem;
+    }
+
+    /* Contact Form */
+    .contact-form-wrapper {
+        padding: 26px 18px;
+    }
+
+    .scroll-down-indicator {
+        display: none;
+    }
+}
+
+/* Extra Small Phones (max-width: 480px) */
+@media (max-width: 480px) {
+    .hero-name {
+        font-size: 2rem;
+    }
+
+    .hero-developer-img {
+        max-height: 250px;
+    }
+
+    .meta-item {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+
+    .brand-name {
+        font-size: 1.15rem;
+    }
+
+    .skill-card-3d {
+        width: 290px;
+        margin-left: -145px;
+    }
+
+    .skill-card-3d .card-inner {
+        padding: 18px 14px;
+    }
+
+    .about-profile-card {
+        padding: 22px 16px;
+    }
+}
